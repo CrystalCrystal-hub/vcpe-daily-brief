@@ -480,7 +480,7 @@
     },
     "2026-12-02": {
       "morning": true,
-      "evening": false
+      "evening": true
     }
   },
   "latest": "2026-12-02"
