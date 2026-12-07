@@ -504,8 +504,8 @@
       "evening": true
     },
     "2026-12-07": {
-      "morning": false,
-      "evening": true
+      "morning": true,
+      "evening": false
     }
   },
   "latest": "2026-12-07"
