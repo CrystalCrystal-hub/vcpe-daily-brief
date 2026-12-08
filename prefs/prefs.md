@@ -95,13 +95,13 @@
 > 注：聚合晨报（陆家嘴早餐/财经早餐）仅作"线索来源"，**不作为链接目标**，也不作为其混排内容直接搬运。
 
 ## 9. 发布与阶段
-- 发布：**暂定仅公众号单平台分发**（2026-10-22 用户决定）；流程为浏览器打开 wechat-morning/evening HTML → 全选复制 → 公众号后台粘贴 → 草稿箱 → 人工点发布
+- 发布：**只维护网页版一份**（2026-12-07 用户决定，公众号版本暂停更新）；每日只生成 `morning-YYYY-MM-DD.html` / `evening-YYYY-MM-DD.html`，不再生成 wechat / xhs 文件，历史归档里已有的这类文件保留不动。此前"仅公众号分发"（2026-10-22 定）的决定至此暂停，日后若恢复公众号再另行启用。
 - **发布时段（2026-10-22 用户定）**：早报 **9:00 左右发出**（用户 9 点前在家抽检、公司电脑无人值守的场景；9 点发布后 1-3 小时赛马期仍落在 10-12 点工作时段，若后续想提打开率可再试提前至 8:00）；晚报降级为非日更（重磅日才发，放 21:00），精华并入次日早报
-- **每日链路（2026-10-22 定）**：8:45 自动化生成 → 同步线上（1-2 分钟上线）→ **推送当日早报给 Crystal** → Crystal 手机抽检 → 9:00 公众号群发/定时群发。当天链路闭环，无需提前一天备稿
+- **每日链路（2026-12-07 改）**：8:45 自动化生成网页版 → 同步线上（1-2 分钟上线）→ **推送当日早报给 Crystal** → Crystal 手机抽检。当天链路闭环，无需提前一天备稿；公众号群发动作暂停
 - **每日推送动作（2026-10-22 定，17:35 修正）**：早报生成并同步线上后，按优先级向 Crystal 推送当日早报：
-  ① **Agent Mail 邮箱已开通**（GetMe 返回成功）→ 发邮件，附件 `wechat-morning-YYYY-MM-DD.html`，正文含当日要点摘要 + GitHub Pages 当日链接（**主通道**）；
+  ① **Agent Mail 邮箱已开通**（GetMe 返回成功）→ 发邮件，正文含当日要点摘要 + GitHub Pages 当日网页版链接（**主通道**）；公众号版本已暂停生成，不再作为附件。
   ② **企业微信连接器当前不可用**——授权虽显示 connected，但 IM 能力被宿主策略禁用（`im_list_conversations` 报 "IM activation is blocked by Host policy"）且无发送工具，**不要尝试、不要重试，直接跳过**；
-  ③ 兜底：在自动化结果与对话回复中给出当日 GitHub Pages 直接链接（`https://crystalcrystal-hub.github.io/vcpe-daily-brief/archive/YYYY-MM-DD/morning-YYYY-MM-DD.html`），并用 present_files 展示当日 wechat HTML。
+  ③ 兜底：在自动化结果与对话回复中给出当日 GitHub Pages 直接链接（`https://crystalcrystal-hub.github.io/vcpe-daily-brief/archive/YYYY-MM-DD/morning-YYYY-MM-DD.html`），并用 present_files 展示当日网页版 HTML（不再展示 wechat / xhs）。
   Crystal 接收邮箱地址：待其开通邮箱后补录。
 - **标题栏目化**：固定格式《每日早报｜MM月DD日：当日核心事件》（栏目名+日期+热点词，吃搜一搜长尾，回访打开率 +47%）
 - 小红书及其他平台：暂缓，待公众号数据（阅读/涨粉）验证后再议
