@@ -514,7 +514,7 @@
       "evening": true
     },
     "2026-12-09": {
-      "morning": false,
+      "morning": true,
       "evening": true
     }
   },
