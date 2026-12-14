@@ -105,6 +105,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
     "2026-12-14"
   ],
   "files": {
@@ -528,9 +530,17 @@
       "morning": true,
       "evening": false
     },
+    "2026-12-12": {
+      "morning": true,
+      "evening": true
+    },
+    "2026-12-13": {
+      "morning": true,
+      "evening": true
+    },
     "2026-12-14": {
       "morning": true,
-      "evening": false
+      "evening": true
     }
   },
   "latest": "2026-12-14"
