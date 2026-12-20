@@ -570,7 +570,7 @@
     },
     "2026-12-20": {
       "morning": true,
-      "evening": false
+      "evening": true
     }
   },
   "latest": "2026-12-20"
