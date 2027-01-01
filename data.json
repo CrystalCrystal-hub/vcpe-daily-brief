@@ -629,7 +629,7 @@
       "evening": false
     },
     "2027-01-01": {
-      "morning": false,
+      "morning": true,
       "evening": true
     }
   },
