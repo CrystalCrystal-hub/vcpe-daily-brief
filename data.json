@@ -635,7 +635,7 @@
     },
     "2027-01-02": {
       "morning": true,
-      "evening": false
+      "evening": true
     }
   },
   "latest": "2027-01-02"
